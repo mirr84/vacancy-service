@@ -1,4 +1,5 @@
 # vacancy-service
+## mvn spring-boot:run
 
 # Создание новой вакансии
 ## curl -i -X PUT http://localhost:8080/vacancy -H "Content-Type: application/json" -d '{"name":"Test","description":"Desc","position":"Java","salaryLevel":100000,"requiredExperience":"1 год","city":"Москва"}'
